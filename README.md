@@ -1,7 +1,7 @@
 # Land Type Classification with Sentinel-2 Satellite Imagery
 
 Project 6 for the Digital Egypt Pioneers Initiative (DEPI), AI & Data Science
-Track, Round 2.
+Track, Round 5.
 
 This repository contains data exploration notebooks and utilities for
 land-cover classification with the EuroSAT dataset. It includes RGB and
